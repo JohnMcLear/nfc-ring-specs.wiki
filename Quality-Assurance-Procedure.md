@@ -3,7 +3,7 @@ On 1000 rings 10 random rings should be tested.  We should be able to open a box
 
 # Rings should be tested for:
 * Ability to be read on different devices
-* Tested against a Spectrum Analyzer (to detect 13.56Mhz)
+* Correct Frequency
 * Tested 3 times according to our Database
 * Visual inspection
 * Water resistance
@@ -26,14 +26,14 @@ On 1000 rings 10 random rings should be tested.  We should be able to open a box
 * Using the digital calipers Check the ring matches the specifications at https://github.com/JohnMcLear/nfc-ring-specs
 
 ## Tested 3 times according to our Database
-* Write the URL testUID.nfcring.com to a tag or ring then load the app and read the tag.  This will tell you if the ring has been tested 3 times during production.
+* Write the URL testUID.nfcring.com to a tag or ring(you only need to ever do this once) then load the app and read the tag you just wrote.  Hold the ring you are testing to the phone when prompted.  The software will then connect to our API then tell you if the inlay has been tested 3 times during production.
 
 ## Ability to be read on different devices
 * Hold Ring up to a Samsung S4, if the ring works successfully it has passed
 * Place The Ring on Readability testing machine with phone and review count, it should be 10+.  This test will take several minutes to complete.
 
-## Tested against a Spectrum Analyzer (to detect ~13.56Mhz)
-* Turn on the spectrum Analyzer, place the ring on the testing probe.  check that the ring resonates at about 13.56Mhz.  Deviation of +-0.4 should be okay.
+## Correct frequency
+* Place the ring on the Spectrum Analyzer testing probe.  Turn on the spectrum analyzer and check that the pulled down frequency shown on the screen is 13.56Mhz ±0.4.  
 
 ## Water resistance
 * Test the ring on a phone to ensure you can read it, place the ring in the pressure testing machine and load up to 2 Bars.  Remove the ring from the testing machine and attempt to read the ring using the S4.   If you can read ring, it has passed.
