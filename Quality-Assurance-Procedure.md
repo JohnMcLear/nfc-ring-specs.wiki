@@ -1,12 +1,13 @@
 # Overview
-On 1000 rings 10 random rings should be tested.  We should be able to open a box of 1000 rings and pick out 10 random ones, we should not let the factory select which rings we test.  Each ring should have a tag or label so we know the order number, size, required inlay cover color and ring type.
+Quality Assurance(QA) is an important part of ensuring we provide the highest quality product.
+For each 1000 rings produced we take 10 random rings and put them through our QA procedure.  We should be able to open a box of 1000 rings and pick out 10 random ones, we should not let the factory select which rings we test.   Upon successful completion of the test the tested rings should be placed back in their plastic bag which should be signed by the QA tester and should be placed in a separate envelope labelled (QA PASSED).
 
-# Rings should be tested for:
-* Ability to be read on different devices
-* Correct Frequency
-* Tested 3 times according to our Database
+# Required tests
 * Visual inspection
-* Water resistance
+* Ability to be read on different devices
+* Ring Inlays resonate at correct frequency
+* Each Inlay has been tested 3 times
+* Ring is Water resistant up to 2 bars
 
 # What equipment does the tester need?
 * Spectrum Analyzer - IE http://www.sdr-kits.net/Webshop/products.php?72&cPath=5
@@ -17,12 +18,12 @@ On 1000 rings 10 random rings should be tested.  We should be able to open a box
 
 # Instructions for how to do each test (In order)
 ## Visual inspection
-* Check for Scratches and / or unexpected blemishes.
-* Check the inlay cover fills the entire inlay cover space.
 * Check the ring type matches the order requirements by comparing the ring against the order sheet
 * Check the ring metal matches the order requirements by comparing the ring against the order sheet
 * Check the ring inlay covers match the order requirements by comparing the ring against the order sheet
 * Check the ring size matches the order requirements by comparing the ring against the order sheet and using the ring size gauge to ensure the ring center is positioned in the correct place.
+* Check for Scratches and unexpected blemishes.
+* Check the inlay cover fills the entire inlay cover space and has no unexpected marks.
 * Using the digital calipers Check the ring matches the specifications at https://github.com/JohnMcLear/nfc-ring-specs
 
 ## Tested 3 times according to our Database
@@ -37,3 +38,6 @@ On 1000 rings 10 random rings should be tested.  We should be able to open a box
 
 ## Water resistance
 * Test the ring on a phone to ensure you can read it, place the ring in the pressure testing machine and load up to 2 Bars.  Remove the ring from the testing machine and attempt to read the ring using the S4.   If you can read ring, it has passed.
+
+# What is a ring does not pass the tests?
+The batch should be instantly rejected and the factory should be asked to test each ring to ensure they do not fail any tests.
