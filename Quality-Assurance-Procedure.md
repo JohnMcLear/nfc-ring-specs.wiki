@@ -27,7 +27,7 @@ For each 1000 rings produced we take 10 random rings and put them through our QA
 * Using the digital calipers Check the ring matches the specifications at https://github.com/JohnMcLear/nfc-ring-specs
 
 ## Tested 3 times according to our Database
-* Write the URL testUID.nfcring.com to a tag or ring(you only need to ever do this once) then load the app and read the tag you just wrote.  Hold the ring you are testing to the phone when prompted.  The software will then connect to our API then tell you if the inlay has been tested 3 times during production.
+* Write the URL http://testUID.nfcring.com to a tag or ring(you only need to ever do this once) then load the app and read the tag you just wrote.  Hold the ring you are testing to the phone when prompted.  The software will then connect to our API then tell you if the inlay has been tested 3 times during production.
 
 ## Ability to be read on different devices
 * Hold Ring up to a Samsung S4, if the ring works successfully it has passed
