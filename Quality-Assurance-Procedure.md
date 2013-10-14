@@ -25,6 +25,7 @@ For each 1000 rings produced we take 10 random rings and put them through our QA
 * Check for Scratches and unexpected blemishes.
 * Check the inlay cover fills the entire inlay cover space and has no unexpected marks.
 * Using the digital calipers Check the ring matches the specifications at https://github.com/JohnMcLear/nfc-ring-specs
+* Check the consistency of the top clear coat finish, the finish should be of a consistent depth throughout and as the ring is spun facing the light there should be no visible dips/mounds.
 
 ## Tested 3 times according to our Database
 * Write the URL http://testUID.nfcring.com to a tag or ring(you only need to ever do this once) then load the app and read the tag you just wrote.  Hold the ring you are testing to the phone when prompted.  The software will then connect to our API then tell you if the inlay has been tested 3 times during production.
