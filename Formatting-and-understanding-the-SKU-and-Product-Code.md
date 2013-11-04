@@ -18,27 +18,27 @@ NTAG 203 Chip, Version 1, Normal Ring, Normal color Metal, White Top, White Bott
 NTAG 203 Chip, Version 1, Alpha Ring, Blue color Metal, Black Top, Kickstarter Cover Bottom, Size 10
 
 # Ring types
-NORMAL = Normal Ring
-ALPHA = Alpha Ring
+* NORMAL = Normal Ring
+* ALPHA = Alpha Ring
 
 # Metal Color
-T = Titanium, normal color
-B = Black
-BL = Blue
+* T = Titanium, normal color
+* B = Black
+* BL = Blue
 
 # Inlay Covers Colors
-BF = Black Carbon Fiber
-SF = Silver Carbon Fiber
-W = White
-T = Titanium
-S = Silver
-B = Black
-BL = Blue
-P = Purple
-KS = Kickstarter Cover
-WO = Wood
-G = Green
-RB = Rainbow
-R = Red
-OR = Orange
-Y = Yellow
+* BF = Black Carbon Fiber
+* SF = Silver Carbon Fiber
+* W = White
+* T = Titanium
+* S = Silver
+* B = Black
+* BL = Blue
+* P = Purple
+* KS = Kickstarter Cover
+* WO = Wood
+* G = Green
+* RB = Rainbow
+* R = Red
+* OR = Orange
+* Y = Yellow
