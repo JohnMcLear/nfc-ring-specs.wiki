@@ -15,7 +15,7 @@ NTAG 203 Chip, Version 1, Normal Ring, Normal color Metal, White Top, White Bott
 
 ## Example 3
 `` NTAG203-V1-ALPHA-BL-B-KS-10 `` 
-NTAG 203 Chip, Version 1, Alpha Ring, Blue color Metal, Black Top, Kickstarter Cover (we will provide this) Bottom, Size 10
+NTAG 203 Chip, Version 1, Alpha Ring, Blue color Metal, Black Top, Kickstarter Cover Bottom, Size 10
 
 # Ring types
 NORMAL = Normal Ring
