@@ -22,7 +22,7 @@ NTAG 203 Chip, Version 1, Alpha Ring, Blue color Metal, Black Top, Kickstarter C
 * ALPHA = Alpha Ring
 
 # Metal Color
-* T = Titanium, normal color
+* T = Silver (Titanium), normal color
 * B = Black
 * BL = Blue
 
@@ -30,8 +30,8 @@ NTAG 203 Chip, Version 1, Alpha Ring, Blue color Metal, Black Top, Kickstarter C
 * BF = Black Carbon Fiber
 * SF = Silver Carbon Fiber
 * W = White
-* T = Titanium
-* S = Silver
+* T = Transparent
+* S = Silver (Titanium)
 * B = Black
 * BL = Blue
 * P = Purple
