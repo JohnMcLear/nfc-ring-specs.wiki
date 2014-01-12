@@ -42,3 +42,4 @@ NTAG 203 Chip, Version 1, Alpha Ring, Blue color Metal, Black Top, Kickstarter C
 * R = Red
 * OR = Orange
 * Y = Yellow
+* X = Custom Cover (Artwork provided by customer)
