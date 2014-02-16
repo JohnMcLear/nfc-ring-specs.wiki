@@ -15,6 +15,7 @@ For each 1000 rings produced we take 10 random rings and put them through our QA
 * Water pressure creator machine - IE http://www.ebay.co.uk/itm/High-Quality-Watch-Waterproof-Tester-Meter-Tool-6ATM-Water-Resistance-of-Case-/281123542111?pt=UK_Jewellery_Watches_WatchAccessories_SpareParts_SM&hash=item417444d45f
 * Digital calipers - IE http://www.ebay.co.uk/itm/DIGITAL-CALIPER-GAUGE-VERNIER-CARBON-FIBER-COMPOSITES-LCD-CALIPER-MEASURING-TOOL-/360693071858?pt=UK_Measuring_Tools_Levels&hash=item53fafb7ff2
 * The NFC Ring Sweet Spot Testing Machine - http://www.youtube.com/watch?v=WYHmERbewWA
+* Samsung S4 or Nexus 5 with the NFC Ring Factory Testing App installed
 
 # Instructions for how to do each test (In order)
 ## Visual inspection
@@ -31,7 +32,7 @@ For each 1000 rings produced we take 10 random rings and put them through our QA
 * Write the URL http://testUID.nfcring.com to a tag or ring(you only need to ever do this once) then load the app and read the tag you just wrote.  Hold the ring you are testing to the phone when prompted.  The software will then connect to our API then tell you if the inlay has been tested 3 times during production.
 
 ## Ability to be read on different devices
-* Hold Ring up to a Samsung S4, if the ring works successfully it has passed
+* Hold Ring up to a Samsung S4 or Nexus 5 with the NFC Ring Factory Testing App installed and running, if the ring works successfully(phone will beep/vibrate and screen will flash green) it has passed
 * Place The Ring on Readability testing machine with phone and review count, it should be 10+.  This test will take several minutes to complete.
 
 ## Correct frequency
