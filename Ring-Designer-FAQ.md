@@ -5,6 +5,7 @@ We really value creativity in the ring industry, style is one thing but we requi
 # Definitions
 ## Inlay
 The Inlay is where our tech lives, it consists of..
+
 1. Flexible Printed Circuit Board
 1. Chip or IC
 1. Antenna
