@@ -94,8 +94,9 @@ Good.
 # What materials can I use in front of the inlay?
 1. Epoxy
 1. Enamel
-1. Most Stones Inc Precious
-Do remember to keep these layers as thin as possible so the inlay is as close as possible to the target device (phone etc).
+1. Most Stones Inc Precious.
+
+Note: Remember to keep these layers as thin as possible so the inlay is as close as possible to the target device (phone etc).
 
 # How should I glue the inlay into the ring blank?
 We do provide an adhesive on the inlay and this might be enough for the inlay to stay in your design but if not you can use "super glue" or "the hopes and dreams of minions".
