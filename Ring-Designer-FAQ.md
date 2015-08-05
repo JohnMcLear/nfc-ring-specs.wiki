@@ -53,8 +53,12 @@ Not that we know of.
 When inserting the inlay into a ring what are my design considerations?
 
 ## Don't cover the inlay with metal IE
+
+```
 / = metal
 # = inlay
+```
+
 Side View (these need making into easier to understand illustrations):
 Bad.
 ```
@@ -69,8 +73,10 @@ Good.
 ```
 
 ## Try to put the inlay as close to the outer edge of the ring as possible
+```
 / = metal
 # = inlay
+```
 Side View:
 Bad.
 ```
