@@ -8,6 +8,8 @@ For each 1000 rings produced we take 10 random rings and put them through our QA
 * Ring Inlays resonate at correct frequency
 * Each Inlay has been tested 3 times
 * Ring is Water resistant up to 2 bars
+* If 2016 ring, ensure the engraving is in the correct location
+* If 2016 ring, ensure the engraving can be easily located by touch 
 
 # What equipment does the tester need?
 * Spectrum Analyzer - IE http://www.sdr-kits.net/Webshop/products.php?72&cPath=5
